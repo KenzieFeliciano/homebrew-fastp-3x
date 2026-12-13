@@ -1,10 +1,9 @@
 class Fastp3x < Formula
   desc "FASTQ preprocessor: fastp 1.3.7, 3x faster on one Apple Silicon core, same output"
   homepage "https://github.com/KenzieFeliciano/fastp-3x"
-  # Filled in when the release tag is published: url, version and sha256 of the tag's source archive.
   url "https://github.com/KenzieFeliciano/fastp-3x/archive/refs/tags/v1.3.7-3x.1.tar.gz"
   version "1.3.7-3x.1"
-  sha256 "SHA256_OF_RELEASE_TARBALL"
+  sha256 "a7c820a644f4b3ad91e1631da6e0dbd9a22b6ba2d858e062da2cf21cc6e8d47c"
   license "MIT"
   head "https://github.com/KenzieFeliciano/fastp-3x.git", branch: "main"
 
