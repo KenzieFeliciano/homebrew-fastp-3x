@@ -30,7 +30,7 @@ class Fastp3x < Formula
 
       The 3x speedup was measured with uncompressed FASTQ in and out, one worker thread (-w 1),
       on Apple Silicon. To check identical output and the speedup on your own data, see
-        https://github.com/KenzieFeliciano/fastp-3x#verify-it-in-one-command
+        https://github.com/KenzieFeliciano/fastp-3x#verify-it-yourself
     EOS
   end
 
